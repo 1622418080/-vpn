@@ -1,0 +1,667 @@
+{
+  "version": 2,
+  "settings": {
+    "siteName": "流量光",
+    "tagline": "升级版会员运营平台",
+    "heroTitle": "把会员订阅、内容分发和运营管理放进一个清晰的控制台里。",
+    "heroSubtitle": "这是一套更完整的本地全栈版本，覆盖公开站点、会员中心、财务流水、服务状态和管理员后台。",
+    "supportEmail": "support@liuliangguang.local"
+  },
+  "coupons": [
+    {
+      "id": "cpn_1001",
+      "code": "WELCOME10",
+      "type": "percent",
+      "value": 10,
+      "minAmount": 19,
+      "active": true,
+      "description": "新用户通用 9 折券"
+    },
+    {
+      "id": "cpn_1002",
+      "code": "PRO20",
+      "type": "flat",
+      "value": 20,
+      "minAmount": 49,
+      "active": true,
+      "description": "专业版及以上立减 20 元"
+    }
+  ],
+  "users": [
+    {
+      "id": "u_admin",
+      "name": "平台管理员",
+      "email": "admin@example.com",
+      "passwordHash": "240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9",
+      "role": "admin",
+      "status": "active",
+      "balance": 999,
+      "createdAt": "2026-04-16T00:00:00.000Z",
+      "profile": {
+        "phone": "18800000000",
+        "company": "流量光运营组",
+        "bio": "负责整个平台的套餐、订单、工单与内容管理。"
+      }
+    },
+    {
+      "id": "u_demo",
+      "name": "演示用户",
+      "email": "demo@example.com",
+      "passwordHash": "d3ad9315b7be5dd53b31a273b3b3aba5defe700808305aa16a3062b76658a791",
+      "role": "user",
+      "status": "active",
+      "balance": 68,
+      "createdAt": "2026-04-16T00:00:00.000Z",
+      "profile": {
+        "phone": "13900000000",
+        "company": "个人开发者",
+        "bio": "关注稳定性、可视化和自助服务体验。"
+      }
+    },
+    {
+      "id": "u_ops",
+      "name": "渠道运营",
+      "email": "ops@example.com",
+      "passwordHash": "1c68ea370b40c06fcaf7f26c8b1dba9c20295611ef21c1531ae7a96b4df4f05e",
+      "role": "user",
+      "status": "active",
+      "balance": 120,
+      "createdAt": "2026-04-14T00:00:00.000Z",
+      "profile": {
+        "phone": "13700000000",
+        "company": "渠道合作方",
+        "bio": "主要查看返利和客户状态。"
+      }
+    },
+    {
+      "id": "u_8ecfd91c",
+      "name": "jason",
+      "email": "1622418080zxy@gmail.com",
+      "passwordHash": "e6bbe2a1eaca0ef10d17811313c388ba8a33361cd9098cfe525a8f71f309f1da",
+      "role": "user",
+      "status": "active",
+      "balance": 17,
+      "createdAt": "2026-04-16T09:33:53.048Z",
+      "profile": {
+        "phone": "",
+        "company": "",
+        "bio": "欢迎加入流量光会员中心。"
+      }
+    }
+  ],
+  "plans": [
+    {
+      "id": "plan_starter",
+      "name": "轻量版",
+      "price": 19,
+      "period": "月付",
+      "badge": "入门",
+      "description": "面向个人用户的轻量订阅方案。",
+      "features": [
+        "100GB 月流量",
+        "3 个设备同时在线",
+        "基础工单支持",
+        "公告与知识库访问"
+      ],
+      "active": true,
+      "trafficGb": 100,
+      "speed": "300 Mbps"
+    },
+    {
+      "id": "plan_pro",
+      "name": "专业版",
+      "price": 49,
+      "period": "月付",
+      "badge": "热销",
+      "description": "更适合高频访问与稳定使用场景。",
+      "features": [
+        "500GB 月流量",
+        "不限设备数量",
+        "优先工单支持",
+        "推广返利资格"
+      ],
+      "active": true,
+      "trafficGb": 500,
+      "speed": "800 Mbps"
+    },
+    {
+      "id": "plan_team",
+      "name": "团队版",
+      "price": 129,
+      "period": "月付",
+      "badge": "企业",
+      "description": "适合工作室、团队和渠道代理使用。",
+      "features": [
+        "2TB 月流量",
+        "团队管理视图",
+        "专属支持通道",
+        "可扩展套餐配置"
+      ],
+      "active": true,
+      "trafficGb": 2048,
+      "speed": "1 Gbps"
+    }
+  ],
+  "subscriptions": [
+    {
+      "id": "sub_3f977187",
+      "userId": "u_8ecfd91c",
+      "planId": "plan_starter",
+      "status": "active",
+      "startedAt": "2026-04-16T09:34:21.685Z",
+      "expiresAt": "2026-05-16T09:34:21.685Z",
+      "trafficTotalGb": 100,
+      "trafficUsedGb": 18
+    },
+    {
+      "id": "sub_1001",
+      "userId": "u_demo",
+      "planId": "plan_pro",
+      "status": "active",
+      "startedAt": "2026-04-10T00:00:00.000Z",
+      "expiresAt": "2026-05-10T00:00:00.000Z",
+      "trafficTotalGb": 500,
+      "trafficUsedGb": 126
+    },
+    {
+      "id": "sub_1002",
+      "userId": "u_ops",
+      "planId": "plan_team",
+      "status": "active",
+      "startedAt": "2026-04-08T00:00:00.000Z",
+      "expiresAt": "2026-05-08T00:00:00.000Z",
+      "trafficTotalGb": 2048,
+      "trafficUsedGb": 812
+    }
+  ],
+  "orders": [
+    {
+      "id": "ord_376ca3bb",
+      "userId": "u_8ecfd91c",
+      "planId": "plan_starter",
+      "originalAmount": 19,
+      "discountAmount": 0,
+      "amount": 19,
+      "status": "pending",
+      "createdAt": "2026-04-16T09:34:23.127Z",
+      "channel": "manual",
+      "couponCode": ""
+    },
+    {
+      "id": "ord_26db4f26",
+      "userId": "u_8ecfd91c",
+      "planId": "plan_starter",
+      "originalAmount": 19,
+      "discountAmount": 0,
+      "amount": 19,
+      "status": "paid",
+      "createdAt": "2026-04-16T09:34:19.479Z",
+      "channel": "manual",
+      "couponCode": "",
+      "paidAt": "2026-04-16T09:34:21.685Z"
+    },
+    {
+      "id": "ord_30b98ec8",
+      "userId": "u_8ecfd91c",
+      "planId": "plan_starter",
+      "originalAmount": 19,
+      "discountAmount": 0,
+      "amount": 19,
+      "status": "pending",
+      "createdAt": "2026-04-16T09:34:18.290Z",
+      "channel": "manual",
+      "couponCode": ""
+    },
+    {
+      "id": "ord_351fb431",
+      "userId": "u_8ecfd91c",
+      "planId": "plan_starter",
+      "originalAmount": 19,
+      "discountAmount": 0,
+      "amount": 19,
+      "status": "pending",
+      "createdAt": "2026-04-16T09:34:18.287Z",
+      "channel": "manual",
+      "couponCode": ""
+    },
+    {
+      "id": "ord_1001",
+      "userId": "u_demo",
+      "planId": "plan_pro",
+      "originalAmount": 49,
+      "discountAmount": 0,
+      "amount": 49,
+      "status": "paid",
+      "createdAt": "2026-04-10T00:00:00.000Z",
+      "paidAt": "2026-04-10T00:05:00.000Z",
+      "channel": "manual",
+      "couponCode": ""
+    },
+    {
+      "id": "ord_1002",
+      "userId": "u_ops",
+      "planId": "plan_team",
+      "originalAmount": 129,
+      "discountAmount": 0,
+      "amount": 129,
+      "status": "paid",
+      "createdAt": "2026-04-08T00:00:00.000Z",
+      "paidAt": "2026-04-08T00:03:00.000Z",
+      "channel": "manual",
+      "couponCode": ""
+    }
+  ],
+  "notifications": [
+    {
+      "id": "ntf_9802c975",
+      "userId": "u_8ecfd91c",
+      "title": "新订单已创建",
+      "content": "订单 ord_376ca3bb 已创建，待支付金额 19 元。",
+      "level": "info",
+      "read": false,
+      "createdAt": "2026-04-16T09:34:23.127Z"
+    },
+    {
+      "id": "ntf_11a56be7",
+      "userId": "u_8ecfd91c",
+      "title": "订单支付成功",
+      "content": "轻量版 已开通，金额 19 元。",
+      "level": "success",
+      "read": false,
+      "createdAt": "2026-04-16T09:34:21.686Z"
+    },
+    {
+      "id": "ntf_d4c7e148",
+      "userId": "u_8ecfd91c",
+      "title": "新订单已创建",
+      "content": "订单 ord_26db4f26 已创建，待支付金额 19 元。",
+      "level": "info",
+      "read": false,
+      "createdAt": "2026-04-16T09:34:19.479Z"
+    },
+    {
+      "id": "ntf_ffd29baf",
+      "userId": "u_8ecfd91c",
+      "title": "新订单已创建",
+      "content": "订单 ord_30b98ec8 已创建，待支付金额 19 元。",
+      "level": "info",
+      "read": false,
+      "createdAt": "2026-04-16T09:34:18.290Z"
+    },
+    {
+      "id": "ntf_b11b76ac",
+      "userId": "u_8ecfd91c",
+      "title": "新订单已创建",
+      "content": "订单 ord_351fb431 已创建，待支付金额 19 元。",
+      "level": "info",
+      "read": false,
+      "createdAt": "2026-04-16T09:34:18.288Z"
+    },
+    {
+      "id": "ntf_1001",
+      "userId": "u_demo",
+      "title": "专业版订阅已激活",
+      "content": "你的专业版套餐已经生效，可以在订阅页查看流量与到期时间。",
+      "level": "success",
+      "read": false,
+      "createdAt": "2026-04-10T00:06:00.000Z"
+    },
+    {
+      "id": "ntf_1002",
+      "userId": "u_demo",
+      "title": "欢迎使用升级版控制台",
+      "content": "现在你可以在通知中心统一查看订单、工单和系统提醒。",
+      "level": "info",
+      "read": false,
+      "createdAt": "2026-04-16T00:00:00.000Z"
+    },
+    {
+      "id": "ntf_1003",
+      "userId": "u_ops",
+      "title": "渠道返利已结算",
+      "content": "本周返利已更新到你的钱包流水，可前往返利页查看。",
+      "level": "success",
+      "read": true,
+      "createdAt": "2026-04-12T10:01:00.000Z"
+    }
+  ],
+  "auditLogs": [
+    {
+      "id": "log_f6e83abd",
+      "createdAt": "2026-04-16T09:34:23.127Z",
+      "actorId": "u_8ecfd91c",
+      "actorName": "jason",
+      "actorRole": "user",
+      "action": "order.create",
+      "targetType": "order",
+      "targetId": "ord_376ca3bb",
+      "detail": "1622418080zxy@gmail.com 创建订单，金额 19 元"
+    },
+    {
+      "id": "log_18c2781c",
+      "createdAt": "2026-04-16T09:34:21.686Z",
+      "actorId": "u_8ecfd91c",
+      "actorName": "jason",
+      "actorRole": "user",
+      "action": "order.pay",
+      "targetType": "order",
+      "targetId": "ord_26db4f26",
+      "detail": "订单 ord_26db4f26 支付成功，金额 19 元"
+    },
+    {
+      "id": "log_d70f3ed1",
+      "createdAt": "2026-04-16T09:34:19.479Z",
+      "actorId": "u_8ecfd91c",
+      "actorName": "jason",
+      "actorRole": "user",
+      "action": "order.create",
+      "targetType": "order",
+      "targetId": "ord_26db4f26",
+      "detail": "1622418080zxy@gmail.com 创建订单，金额 19 元"
+    },
+    {
+      "id": "log_e0114a15",
+      "createdAt": "2026-04-16T09:34:18.290Z",
+      "actorId": "u_8ecfd91c",
+      "actorName": "jason",
+      "actorRole": "user",
+      "action": "order.create",
+      "targetType": "order",
+      "targetId": "ord_30b98ec8",
+      "detail": "1622418080zxy@gmail.com 创建订单，金额 19 元"
+    },
+    {
+      "id": "log_cb29113a",
+      "createdAt": "2026-04-16T09:34:18.288Z",
+      "actorId": "u_8ecfd91c",
+      "actorName": "jason",
+      "actorRole": "user",
+      "action": "order.create",
+      "targetType": "order",
+      "targetId": "ord_351fb431",
+      "detail": "1622418080zxy@gmail.com 创建订单，金额 19 元"
+    },
+    {
+      "id": "log_e672e84c",
+      "createdAt": "2026-04-16T09:34:11.479Z",
+      "actorId": "u_8ecfd91c",
+      "actorName": "jason",
+      "actorRole": "user",
+      "action": "auth.login",
+      "targetType": "session",
+      "targetId": "47958cba",
+      "detail": "1622418080zxy@gmail.com 登录系统"
+    },
+    {
+      "id": "log_0dffc4c5",
+      "createdAt": "2026-04-16T09:33:53.048Z",
+      "actorId": "u_8ecfd91c",
+      "actorName": "jason",
+      "actorRole": "user",
+      "action": "auth.register",
+      "targetType": "user",
+      "targetId": "u_8ecfd91c",
+      "detail": "新用户 1622418080zxy@gmail.com 完成注册"
+    },
+    {
+      "id": "log_1001",
+      "createdAt": "2026-04-16T00:00:00.000Z",
+      "actorId": "u_admin",
+      "actorName": "平台管理员",
+      "actorRole": "admin",
+      "action": "admin.settings.update",
+      "targetType": "settings",
+      "targetId": "site",
+      "detail": "初始化升级版站点设置"
+    },
+    {
+      "id": "log_1002",
+      "createdAt": "2026-04-15T10:00:00.000Z",
+      "actorId": "u_admin",
+      "actorName": "平台管理员",
+      "actorRole": "admin",
+      "action": "admin.announcement.create",
+      "targetType": "announcement",
+      "targetId": "ann_1002",
+      "detail": "发布服务状态页上线公告"
+    },
+    {
+      "id": "log_1003",
+      "createdAt": "2026-04-10T00:05:00.000Z",
+      "actorId": "u_demo",
+      "actorName": "演示用户",
+      "actorRole": "user",
+      "action": "order.pay",
+      "targetType": "order",
+      "targetId": "ord_1001",
+      "detail": "订单 ord_1001 支付成功，金额 49 元"
+    }
+  ],
+  "transactions": [
+    {
+      "id": "txn_94730359",
+      "userId": "u_8ecfd91c",
+      "type": "expense",
+      "amount": -19,
+      "note": "支付订单 ord_26db4f26",
+      "createdAt": "2026-04-16T09:34:21.686Z"
+    },
+    {
+      "id": "txn_8c13a58f",
+      "userId": "u_8ecfd91c",
+      "type": "bonus",
+      "amount": 36,
+      "note": "新用户欢迎余额",
+      "createdAt": "2026-04-16T09:33:53.048Z"
+    },
+    {
+      "id": "txn_1001",
+      "userId": "u_demo",
+      "type": "topup",
+      "amount": 80,
+      "note": "模拟充值",
+      "createdAt": "2026-04-09T08:00:00.000Z"
+    },
+    {
+      "id": "txn_1002",
+      "userId": "u_demo",
+      "type": "expense",
+      "amount": -49,
+      "note": "支付订单 ord_1001",
+      "createdAt": "2026-04-10T00:05:00.000Z"
+    },
+    {
+      "id": "txn_1003",
+      "userId": "u_demo",
+      "type": "commission",
+      "amount": 37,
+      "note": "推广返利结算",
+      "createdAt": "2026-04-12T10:00:00.000Z"
+    },
+    {
+      "id": "txn_1004",
+      "userId": "u_ops",
+      "type": "topup",
+      "amount": 249,
+      "note": "渠道预存",
+      "createdAt": "2026-04-07T09:00:00.000Z"
+    },
+    {
+      "id": "txn_1005",
+      "userId": "u_ops",
+      "type": "expense",
+      "amount": -129,
+      "note": "支付订单 ord_1002",
+      "createdAt": "2026-04-08T00:03:00.000Z"
+    }
+  ],
+  "tickets": [
+    {
+      "id": "tic_1001",
+      "userId": "u_demo",
+      "subject": "如何查看我的订阅剩余流量？",
+      "priority": "normal",
+      "status": "open",
+      "createdAt": "2026-04-12T09:00:00.000Z",
+      "updatedAt": "2026-04-12T09:30:00.000Z",
+      "messages": [
+        {
+          "id": "msg_1001",
+          "author": "演示用户",
+          "role": "user",
+          "content": "我想确认当前套餐还剩多少流量。",
+          "createdAt": "2026-04-12T09:00:00.000Z"
+        },
+        {
+          "id": "msg_1002",
+          "author": "平台管理员",
+          "role": "admin",
+          "content": "仪表盘和订阅页都能看到实时演示数据，当前已为你开启显示。",
+          "createdAt": "2026-04-12T09:30:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "tic_1002",
+      "userId": "u_ops",
+      "subject": "能否增加推广数据导出？",
+      "priority": "high",
+      "status": "closed",
+      "createdAt": "2026-04-11T15:00:00.000Z",
+      "updatedAt": "2026-04-11T16:00:00.000Z",
+      "messages": [
+        {
+          "id": "msg_1003",
+          "author": "渠道运营",
+          "role": "user",
+          "content": "希望能在后台导出邀请明细。",
+          "createdAt": "2026-04-11T15:00:00.000Z"
+        },
+        {
+          "id": "msg_1004",
+          "author": "平台管理员",
+          "role": "admin",
+          "content": "已记录为下阶段需求，目前可先在返利榜单中查看概览。",
+          "createdAt": "2026-04-11T16:00:00.000Z"
+        }
+      ]
+    }
+  ],
+  "announcements": [
+    {
+      "id": "ann_1001",
+      "title": "升级版平台演示已上线",
+      "content": "首页、会员中心、财务和后台管理已整合进同一套本地可运行的全栈系统。",
+      "level": "info",
+      "createdAt": "2026-04-16T00:00:00.000Z"
+    },
+    {
+      "id": "ann_1002",
+      "title": "新增服务状态页",
+      "content": "可公开展示节点延迟、负载和运行状态，适合做对外服务透明化页面。",
+      "level": "success",
+      "createdAt": "2026-04-15T10:00:00.000Z"
+    },
+    {
+      "id": "ann_1003",
+      "title": "后台支持内容运营",
+      "content": "管理员可以直接新增公告和知识库文章，前台会同步展示。",
+      "level": "warning",
+      "createdAt": "2026-04-14T12:00:00.000Z"
+    }
+  ],
+  "articles": [
+    {
+      "id": "art_1001",
+      "title": "新用户快速开始",
+      "category": "入门",
+      "excerpt": "从注册、购买套餐到查看订阅，一次性看懂使用流程。",
+      "content": "登录后先前往套餐中心下单，支付完成后订阅页会显示有效期、流量和速度档位，余额和流水则在钱包页查看。",
+      "createdAt": "2026-04-15T00:00:00.000Z"
+    },
+    {
+      "id": "art_1002",
+      "title": "如何理解服务状态页",
+      "category": "产品",
+      "excerpt": "公开展示节点健康度、负载、延迟和地区信息。",
+      "content": "状态页可以作为对外可信窗口，既方便用户判断服务可用性，也方便运营团队快速暴露异常区域。",
+      "createdAt": "2026-04-14T00:00:00.000Z"
+    },
+    {
+      "id": "art_1003",
+      "title": "推广返利看板说明",
+      "category": "运营",
+      "excerpt": "邀请码、点击数、邀请人数和奖励金额都已纳入同一视图。",
+      "content": "返利页为用户展示自身邀请码和排行榜，也方便后续继续接入真实分享链接与佣金结算逻辑。",
+      "createdAt": "2026-04-13T00:00:00.000Z"
+    },
+    {
+      "id": "art_1004",
+      "title": "管理员后台操作指南",
+      "category": "管理",
+      "excerpt": "管理用户、套餐、公告和设置的基础流程。",
+      "content": "管理员在后台可以查看汇总指标，创建套餐和内容，并对用户余额、角色和状态进行调整。",
+      "createdAt": "2026-04-12T00:00:00.000Z"
+    }
+  ],
+  "invites": [
+    {
+      "id": "inv_1001",
+      "userId": "u_demo",
+      "code": "DEMO2026",
+      "invitedCount": 6,
+      "reward": 88,
+      "clicks": 124
+    },
+    {
+      "id": "inv_1002",
+      "userId": "u_ops",
+      "code": "OPS2026",
+      "invitedCount": 12,
+      "reward": 186,
+      "clicks": 270
+    },
+    {
+      "id": "inv_d6215173",
+      "userId": "u_8ecfd91c",
+      "code": "421540CA",
+      "invitedCount": 0,
+      "reward": 0,
+      "clicks": 0
+    }
+  ],
+  "nodes": [
+    {
+      "id": "node_1001",
+      "name": "Hong Kong 01",
+      "region": "亚洲",
+      "latencyMs": 42,
+      "load": 36,
+      "status": "online"
+    },
+    {
+      "id": "node_1002",
+      "name": "Tokyo Edge",
+      "region": "亚洲",
+      "latencyMs": 58,
+      "load": 44,
+      "status": "online"
+    },
+    {
+      "id": "node_1003",
+      "name": "Frankfurt Core",
+      "region": "欧洲",
+      "latencyMs": 173,
+      "load": 61,
+      "status": "degraded"
+    },
+    {
+      "id": "node_1004",
+      "name": "Los Angeles West",
+      "region": "北美",
+      "latencyMs": 148,
+      "load": 53,
+      "status": "online"
+    }
+  ]
+}
